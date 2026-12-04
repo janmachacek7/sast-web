@@ -1,6 +1,6 @@
 /* SAŠT – farby programu Tréneri v škole (z loga TvŠ), systémové písma, bez externých zdrojov */
 :root {
-  --ink: #1d2733;
+  --ink: #2c3e50;          /* tmavomodrá z ponukového listu TvŠ/SAŠT */
   --muted: #4a5868;
   --bg: #ffffff;
   --soft: #f2f7fc;
@@ -10,8 +10,8 @@
   --tvs-red: #eb0614;
   --tvs-yellow: #fbc518;
   --tvs-green: #548235;
-  --accent: #0068b3;       /* tmavší odtieň modrej kvôli kontrastu textu (WCAG AA) */
-  --accent-dark: #004f8a;
+  --accent: #0070ba;       /* modrá nadpisov z ponukového listu TvŠ/SAŠT, kontrast 5,3 : 1 (WCAG AA) */
+  --accent-dark: #00548c;
   --stripe: linear-gradient(90deg, var(--tvs-blue) 0 25%, var(--tvs-red) 25% 50%, var(--tvs-yellow) 50% 75%, var(--tvs-green) 75% 100%);
   --max: 52rem;
 }
@@ -71,7 +71,7 @@ nav a:hover { text-decoration: underline; }
 
 /* Sekcie */
 main section { padding-top: 2.5rem; padding-bottom: .5rem; }
-h2 { font-size: 1.5rem; margin: 0 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--line); }
+h2 { color: var(--accent); font-size: 1.5rem; margin: 0 0 1rem; padding-bottom: .4rem; border-bottom: 2px solid var(--line); }
 h3 { font-size: 1.1rem; margin: 1.25rem 0 .5rem; }
 
 .list { padding-left: 1.25rem; }
