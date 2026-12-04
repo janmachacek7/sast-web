@@ -5,7 +5,7 @@ Statický web občianskeho združenia **Slovenská asociácia školských tréne
 ## Štruktúra
 - `index.html` – O nás, Poslanie a ciele (podľa stanov), Čo robíme, Tréneri v škole, Kontakt, povinné identifikačné údaje
 - `style.css` – vzhľad (systémové písma, neutrálne farby)
-- `favicon.svg` – dočasná ikona (logo zatiaľ neschválené)
+- `logo.png` (512 px), `favicon.png`, `apple-touch-icon.png` – logo schválené výborom (kruhové štvorfarebné logo Tréneri v škole); zdroj: trenerivskole.sk, vektor zatiaľ nemáme
 - `CNAME` – vlastná doména pre GitHub Pages
 
 ## DNS (WEDOS)
